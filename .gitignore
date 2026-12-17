@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+datasets/
+runs/
+outputs/
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tar.gz
+annotations/dronevehicle_refined_coco/*.json
+!annotations/dronevehicle_refined_coco/cleaning_summary.json
+annotations/dronevehicle_refined_yolo_obb/annotation_changes.csv
+annotations/dronevehicle_refined_yolo_obb/labels/
